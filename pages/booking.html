@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Book a stay at Loving Homes Dog Hotel. Fill in your details and get an instant cost estimate.">
+  <title>Book a Stay | Loving Homes Dog Hotel</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <nav class="navbar" role="navigation" aria-label="Main navigation">
+    <a href="../index.html" class="nav-logo" aria-label="Loving Homes – Home">
+      <span class="paw-icon" aria-hidden="true">🐾</span>
+      Loving Homes
+    </a>
+    <button class="hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="nav-menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="nav-menu" role="menubar">
+      <li role="none"><a href="../index.html" role="menuitem">Home</a></li>
+      <li role="none"><a href="facilities.html" role="menuitem">Facilities</a></li>
+      <li role="none"><a href="packages.html" role="menuitem">Packages</a></li>
+      <li role="none"><a href="booking.html" role="menuitem">Book a Stay</a></li>
+      <li role="none"><a href="contact.html" role="menuitem">Contact</a></li>
+      <li role="none"><a href="booking.html" class="nav-cta" role="menuitem">Book Now</a></li>
+    </ul>
+  </nav>
+
+  <nav aria-label="Breadcrumb" class="breadcrumb">
+    <a href="../index.html">Home</a>
+    <span class="sep" aria-hidden="true">›</span>
+    <span aria-current="page">Book a Stay</span>
+  </nav>
+
+  <main id="main-content">
+
+    <header class="page-header">
+      <span class="section-label">Reservations</span>
+      <h1>Book Your Dog's Stay</h1>
+      <p>Fill in the details below and get an instant cost estimate. Our team will confirm your booking within 24 hours.</p>
+    </header>
+
+    <section class="section" aria-labelledby="booking-heading">
+      <div style="max-width: 760px; margin: 0 auto;">
+
+        <div role="alert" class="alert alert-success" id="formSuccess" aria-live="polite">
+          <span aria-hidden="true">✅</span> Booking request submitted! We'll confirm within 24 hours. Thank you!
+        </div>
+        <div role="alert" class="alert alert-error" id="formError" aria-live="polite">
+          <span aria-hidden="true">⚠️</span> Please fill in all required fields.
+        </div>
+
+        <div style="background: #181818; border: 1px solid var(--border); border-radius: var(--radius); padding: 40px;">
+
+          <h2 id="booking-heading" style="font-family: var(--font-display); font-size: 1.6rem; margin-bottom: 8px; color: var(--dark);">Booking Form</h2>
+          <p style="color: var(--mid); font-size: 0.9rem; margin-bottom: 32px;">Fields marked with <span aria-label="required">*</span> are required.</p>
+
+          <form id="bookingForm" novalidate aria-label="Dog boarding booking form">
+
+            
+            <fieldset style="border: none; padding: 0; margin: 0 0 32px;">
+              <legend style="font-family: var(--font-display); font-size: 1.2rem; font-weight: 600; color: var(--dark); margin-bottom: 20px; padding-bottom: 10px; border-bottom: 2px solid var(--border); width: 100%;">
+                👤 Owner Details
+              </legend>
+
+              <div class="grid-2" style="gap: 20px;">
+                <div class="form-group">
+                  <label for="ownerName">Owner's Full Name <span class="required" aria-label="required">*</span></label>
+                  <input type="text" id="ownerName" name="ownerName" class="form-control"
+                    placeholder="e.g. Jane Smith" required autocomplete="name"
+                    aria-required="true" aria-describedby="ownerName-hint">
+                  <span id="ownerName-hint" class="sr-only">Enter the full name of the dog's owner</span>
+                </div>
+                <div class="form-group">
+                  <label for="ownerPhone">Phone Number <span class="required" aria-label="required">*</span></label>
+                  <input type="tel" id="ownerPhone" name="ownerPhone" class="form-control"
+                    placeholder="e.g. +852 9123 4567" required autocomplete="tel"
+                    aria-required="true">
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="ownerEmail">Email Address <span class="required" aria-label="required">*</span></label>
+                <input type="email" id="ownerEmail" name="ownerEmail" class="form-control"
+                  placeholder="e.g. jane@email.com" required autocomplete="email"
+                  aria-required="true">
+              </div>
+            </fieldset>
+
+            
+            <fieldset style="border: none; padding: 0; margin: 0 0 32px;">
+              <legend style="font-family: var(--font-display); font-size: 1.2rem; font-weight: 600; color: var(--dark); margin-bottom: 20px; padding-bottom: 10px; border-bottom: 2px solid var(--border); width: 100%;">
+                🐕 Dog Details
+              </legend>
+
+              <div class="grid-2" style="gap: 20px;">
+                <div class="form-group">
+                  <label for="dogName">Dog's Name <span class="required" aria-label="required">*</span></label>
+                  <input type="text" id="dogName" name="dogName" class="form-control"
+                    placeholder="e.g. Buddy" required aria-required="true">
+                </div>
+                <div class="form-group">
+                  <label for="dogBreed">Breed</label>
+                  <input type="text" id="dogBreed" name="dogBreed" class="form-control"
+                    placeholder="e.g. Golden Retriever" autocomplete="off">
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label>Dog's Gender <span class="required" aria-label="required">*</span></label>
+                <div class="radio-group" role="radiogroup" aria-label="Select dog's gender">
+                  <label>
+                    <input type="radio" name="dogGender" value="male" required aria-required="true"> Male
+                  </label>
+                  <label>
+                    <input type="radio" name="dogGender" value="female"> Female
+                  </label>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="specialNeeds">Special Requirements / Medical Notes</label>
+                <textarea id="specialNeeds" name="specialNeeds" class="form-control"
+                  rows="3" placeholder="Any allergies, medications, or behavioural notes..."
+                  aria-describedby="specialNeeds-hint"
+                  style="resize: vertical;"></textarea>
+                <span id="specialNeeds-hint" style="font-size: 0.83rem; color: var(--light-text); margin-top: 4px; display: block;">Optional — helps us prepare better for your dog's stay</span>
+              </div>
+            </fieldset>
+
+            
+            <fieldset style="border: none; padding: 0; margin: 0 0 32px;">
+              <legend style="font-family: var(--font-display); font-size: 1.2rem; font-weight: 600; color: var(--dark); margin-bottom: 20px; padding-bottom: 10px; border-bottom: 2px solid var(--border); width: 100%;">
+                📅 Booking Details
+              </legend>
+
+              <div class="grid-2" style="gap: 20px;">
+                <div class="form-group">
+                  <label for="bookingDate">Check-in Date <span class="required" aria-label="required">*</span></label>
+                  <input type="date" id="bookingDate" name="bookingDate" class="form-control"
+                    required aria-required="true">
+                </div>
+                <div class="form-group">
+                  <label for="numDays">Number of Days <span class="required" aria-label="required">*</span></label>
+                  <input type="number" id="numDays" name="numDays" class="form-control"
+                    placeholder="e.g. 3" min="1" max="365" required aria-required="true"
+                    aria-describedby="numDays-hint">
+                  <span id="numDays-hint" class="sr-only">Enter how many days your dog will stay</span>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="packageType">Package <span class="required" aria-label="required">*</span></label>
+                <select id="packageType" name="packageType" class="form-control" required aria-required="true">
+                  <option value="" disabled selected>— Select a package —</option>
+                  <option value="daycare">Day Care – $200/day</option>
+                  <option value="classic">Classic – $500/day</option>
+                  <option value="premium">Premium – $700/day</option>
+                  <option value="custom">Custom – Contact Us</option>
+                </select>
+              </div>
+            </fieldset>
+
+            
+            <div class="cost-display" role="region" aria-label="Cost estimate" aria-live="polite">
+              <div class="label">Estimated Total Cost</div>
+              <div class="amount" id="totalCost">$0</div>
+              <div class="breakdown" id="costBreakdown">Select a package and enter number of days</div>
+            </div>
+
+            <button type="submit" class="btn btn-primary" style="width: 100%; justify-content: center; font-size: 1.05rem; padding: 16px;">
+              <span aria-hidden="true">🐾</span> Submit Booking Request
+            </button>
+
+            <p style="text-align: center; font-size: 0.85rem; color: var(--light-text); margin-top: 14px;">
+              By submitting, you agree to our <a href="#" style="color: var(--primary);">Terms &amp; Conditions</a>. We will contact you within 24 hours to confirm.
+            </p>
+
+          </form>
+        </div>
+
+        
+        <div style="margin-top: 24px; background: var(--cream); border-radius: var(--radius); padding: 24px; border: 1px solid var(--border);">
+          <h3 style="font-size: 1rem; font-weight: 600; margin-bottom: 12px; color: var(--dark);">
+            <span aria-hidden="true">ℹ️</span> Booking Information
+          </h3>
+          <ul style="display: flex; flex-direction: column; gap: 8px;">
+            <li style="font-size: 0.9rem; color: var(--mid); display: flex; gap: 8px; align-items: flex-start;">
+              <span aria-hidden="true">•</span> All bookings are subject to availability and confirmed via phone or email.
+            </li>
+            <li style="font-size: 0.9rem; color: var(--mid); display: flex; gap: 8px; align-items: flex-start;">
+              <span aria-hidden="true">•</span> For custom packages, pricing is determined after a consultation call.
+            </li>
+            <li style="font-size: 0.9rem; color: var(--mid); display: flex; gap: 8px; align-items: flex-start;">
+              <span aria-hidden="true">•</span> Door-to-door transfer can be arranged — let us know in the notes field.
+            </li>
+            <li style="font-size: 0.9rem; color: var(--mid); display: flex; gap: 8px; align-items: flex-start;">
+              <span aria-hidden="true">•</span> Vaccination records may be required prior to check-in.
+            </li>
+          </ul>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer role="contentinfo">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="logo">🐾 Loving Homes</div>
+        <p>Hong Kong's premier dog hotel, where every dog is treated like family.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="facilities.html">Facilities</a></li>
+          <li><a href="packages.html">Packages</a></li>
+          <li><a href="booking.html">Book a Stay</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Packages</h4>
+        <ul>
+          <li><a href="packages.html#premium">Premium</a></li>
+          <li><a href="packages.html#classic">Classic</a></li>
+          <li><a href="packages.html#daycare">Day Care</a></li>
+          <li><a href="packages.html#custom">Custom</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="tel:+85212345678">+852 1234 5678</a></li>
+          <li><a href="mailto:hello@lovinghomes.hk">hello@lovinghomes.hk</a></li>
+          <li>Kowloon, Hong Kong</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Loving Homes Dog Hotel. All rights reserved.</p>
+      <p>Designed with <span aria-label="love">❤️</span> for dogs and their families.</p>
+    </div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+  <script>
+
+    const params = new URLSearchParams(window.location.search);
+    const pkgParam = params.get('pkg');
+    if (pkgParam) {
+      const select = document.getElementById('packageType');
+      if (select) {
+        select.value = pkgParam;
+        select.dispatchEvent(new Event('change'));
+      }
+    }
+
+    const dateInput = document.getElementById('bookingDate');
+    if (dateInput) {
+      const today = new Date().toISOString().split('T')[0];
+      dateInput.min = today;
+    }
+  </script>
+</body>
+</html>
+

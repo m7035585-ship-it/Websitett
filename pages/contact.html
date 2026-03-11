@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact Loving Homes Dog Hotel in Hong Kong. Get in touch by phone, email, or fill in our contact form.">
+  <title>Contact Us | Loving Homes Dog Hotel</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <nav class="navbar" role="navigation" aria-label="Main navigation">
+    <a href="../index.html" class="nav-logo" aria-label="Loving Homes – Home">
+      <span class="paw-icon" aria-hidden="true">🐾</span>
+      Loving Homes
+    </a>
+    <button class="hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="nav-menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="nav-menu" role="menubar">
+      <li role="none"><a href="../index.html" role="menuitem">Home</a></li>
+      <li role="none"><a href="facilities.html" role="menuitem">Facilities</a></li>
+      <li role="none"><a href="packages.html" role="menuitem">Packages</a></li>
+      <li role="none"><a href="booking.html" role="menuitem">Book a Stay</a></li>
+      <li role="none"><a href="contact.html" role="menuitem">Contact</a></li>
+      <li role="none"><a href="booking.html" class="nav-cta" role="menuitem">Book Now</a></li>
+    </ul>
+  </nav>
+
+  <nav aria-label="Breadcrumb" class="breadcrumb">
+    <a href="../index.html">Home</a>
+    <span class="sep" aria-hidden="true">›</span>
+    <span aria-current="page">Contact Us</span>
+  </nav>
+
+  <main id="main-content">
+
+    <header class="page-header">
+      <span class="section-label">Get in Touch</span>
+      <h1>We'd Love to Hear from You</h1>
+      <p>Questions about packages, a custom quote, or just want to say hello? Our friendly team is here to help.</p>
+    </header>
+
+    <section class="section" aria-labelledby="contact-heading">
+      <h2 id="contact-heading" class="sr-only">Contact Information and Form</h2>
+      <div class="grid-2" style="gap: 48px; align-items: flex-start;">
+
+        
+        <div>
+          <h3 style="font-family: var(--font-display); font-size: 1.5rem; margin-bottom: 24px; color: var(--dark);">Contact Information</h3>
+          <div style="display: flex; flex-direction: column; gap: 16px; margin-bottom: 36px;">
+
+            <div class="contact-info-card scroll-reveal">
+              <div class="contact-icon" aria-hidden="true">📍</div>
+              <div>
+                <h3>Our Location</h3>
+                <p>123 Paw Street, Kowloon<br>Hong Kong</p>
+              </div>
+            </div>
+
+            <div class="contact-info-card scroll-reveal">
+              <div class="contact-icon" aria-hidden="true">📞</div>
+              <div>
+                <h3>Phone</h3>
+                <p><a href="tel:+85212345678">+852 1234 5678</a></p>
+                <p style="font-size: 0.82rem; margin-top: 2px; color: var(--light-text);">Mon–Sun, 7am – 9pm</p>
+              </div>
+            </div>
+
+            <div class="contact-info-card scroll-reveal">
+              <div class="contact-icon" aria-hidden="true">✉️</div>
+              <div>
+                <h3>Email</h3>
+                <p><a href="mailto:obada8236@gmail.com">obada8236@gmail.com</a></p>
+                <p style="font-size: 0.82rem; margin-top: 2px; color: var(--light-text);">We reply within 24 hours</p>
+              </div>
+            </div>
+
+            <div class="contact-info-card scroll-reveal">
+              <div class="contact-icon" aria-hidden="true">🕐</div>
+              <div>
+                <h3>Opening Hours</h3>
+                <p>Monday – Sunday: 7:00am – 9:00pm</p>
+                <p style="font-size: 0.82rem; margin-top: 2px; color: var(--light-text);">24/7 veterinary care available</p>
+              </div>
+            </div>
+
+          </div>
+
+          
+          <div style="background: var(--cream); border-radius: var(--radius); padding: 32px; border: 1px solid var(--border); text-align: center;" class="scroll-reveal">
+            <div style="font-size: 2.5rem; margin-bottom: 12px;" aria-hidden="true">🗺️</div>
+            <h3 style="font-size: 1rem; font-weight: 600; margin-bottom: 6px; color: var(--dark);">Find Us in Kowloon</h3>
+            <p style="font-size: 0.85rem; color: var(--mid);">123 Paw Street, Kowloon, Hong Kong</p>
+            <a href="https://maps.google.com" target="_blank" rel="noopener noreferrer"
+              style="display: inline-block; margin-top: 14px; color: var(--primary); font-size: 0.9rem; font-weight: 600;"
+              aria-label="Open location in Google Maps (opens new tab)">
+              Open in Google Maps →
+            </a>
+          </div>
+        </div>
+
+        
+        <div>
+          <div style="background: #181818; border: 1px solid var(--border); border-radius: var(--radius); padding: 36px;">
+            <h3 style="font-family: var(--font-display); font-size: 1.5rem; margin-bottom: 8px; color: var(--dark);">Send Us a Message</h3>
+            <p style="color: var(--mid); font-size: 0.9rem; margin-bottom: 28px;">We'll get back to you within 24 hours.</p>
+
+            <div role="alert" class="alert alert-success" id="contactSuccess" aria-live="polite">
+              <span aria-hidden="true">✅</span> Message sent! We'll be in touch soon. Thank you!
+            </div>
+
+            <form id="contactForm" novalidate aria-label="Contact form">
+
+              <div class="form-group">
+                <label for="contactName">Your Name <span class="required" aria-label="required">*</span></label>
+                <input type="text" id="contactName" name="contactName" class="form-control"
+                  placeholder="e.g. Jane Smith" required autocomplete="name" aria-required="true">
+              </div>
+
+              <div class="form-group">
+                <label for="contactEmail">Email Address <span class="required" aria-label="required">*</span></label>
+                <input type="email" id="contactEmail" name="contactEmail" class="form-control"
+                  placeholder="e.g. jane@email.com" required autocomplete="email" aria-required="true">
+              </div>
+
+              <div class="form-group">
+                <label for="contactPhone">Phone Number</label>
+                <input type="tel" id="contactPhone" name="contactPhone" class="form-control"
+                  placeholder="e.g. +852 9123 4567" autocomplete="tel">
+              </div>
+
+              <div class="form-group">
+                <label for="contactSubject">Subject <span class="required" aria-label="required">*</span></label>
+                <select id="contactSubject" name="contactSubject" class="form-control" required aria-required="true">
+                  <option value="" disabled selected>— Select a topic —</option>
+                  <option value="booking">Booking Enquiry</option>
+                  <option value="packages">Package Information</option>
+                  <option value="custom">Custom Package Quote</option>
+                  <option value="facilities">Facilities Question</option>
+                  <option value="other">Other</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="contactMessage">Message <span class="required" aria-label="required">*</span></label>
+                <textarea id="contactMessage" name="contactMessage" class="form-control"
+                  rows="5" placeholder="Tell us how we can help you..."
+                  required aria-required="true"
+                  style="resize: vertical;"></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary" style="width: 100%; justify-content: center; font-size: 1rem; padding: 15px;">
+                <span aria-hidden="true">✉️</span> Send Message
+              </button>
+
+            </form>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    
+    <section class="section section-alt" aria-labelledby="faq-heading">
+      <div class="section-header scroll-reveal">
+        <span class="section-label">FAQ</span>
+        <h2 id="faq-heading">Frequently Asked Questions</h2>
+      </div>
+      <div style="max-width: 760px; margin: 0 auto; display: flex; flex-direction: column; gap: 16px;">
+
+        <details class="card scroll-reveal" style="padding: 0;" aria-label="FAQ: What vaccinations are required?">
+          <summary style="padding: 20px 24px; cursor: pointer; font-weight: 600; color: var(--dark); list-style: none; display: flex; justify-content: space-between; align-items: center;">
+            What vaccinations are required?
+            <span aria-hidden="true" style="color: var(--primary); font-size: 1.2rem;">+</span>
+          </summary>
+          <div style="padding: 0 24px 20px; color: var(--mid); font-size: 0.95rem; line-height: 1.7; border-top: 1px solid var(--border);">
+            <p style="margin-top: 16px;">All dogs must be up to date on core vaccinations including Distemper, Parvovirus, and Rabies. Bordetella (kennel cough) is also strongly recommended. Please bring your vaccination records on check-in day.</p>
+          </div>
+        </details>
+
+        <details class="card scroll-reveal" aria-label="FAQ: Can I visit my dog during their stay?">
+          <summary style="padding: 20px 24px; cursor: pointer; font-weight: 600; color: var(--dark); list-style: none; display: flex; justify-content: space-between; align-items: center;">
+            Can I visit my dog during their stay?
+            <span aria-hidden="true" style="color: var(--primary); font-size: 1.2rem;">+</span>
+          </summary>
+          <div style="padding: 0 24px 20px; color: var(--mid); font-size: 0.95rem; line-height: 1.7; border-top: 1px solid var(--border);">
+            <p style="margin-top: 16px;">We generally discourage visits as they can cause anxiety for some dogs. However, we provide daily photo and video updates so you can always see how your pup is doing. For extended stays, visits can be arranged by appointment.</p>
+          </div>
+        </details>
+
+        <details class="card scroll-reveal" aria-label="FAQ: Do you accommodate dogs with medical conditions?">
+          <summary style="padding: 20px 24px; cursor: pointer; font-weight: 600; color: var(--dark); list-style: none; display: flex; justify-content: space-between; align-items: center;">
+            Do you accommodate dogs with medical conditions?
+            <span aria-hidden="true" style="color: var(--primary); font-size: 1.2rem;">+</span>
+          </summary>
+          <div style="padding: 0 24px 20px; color: var(--mid); font-size: 0.95rem; line-height: 1.7; border-top: 1px solid var(--border);">
+            <p style="margin-top: 16px;">Yes. With 24/7 on-site veterinary care, we are well-equipped to handle dogs with medical needs. Please mention any conditions, medications, or special requirements when booking, and our team will prepare accordingly.</p>
+          </div>
+        </details>
+
+        <details class="card scroll-reveal" aria-label="FAQ: What is your cancellation policy?">
+          <summary style="padding: 20px 24px; cursor: pointer; font-weight: 600; color: var(--dark); list-style: none; display: flex; justify-content: space-between; align-items: center;">
+            What is your cancellation policy?
+            <span aria-hidden="true" style="color: var(--primary); font-size: 1.2rem;">+</span>
+          </summary>
+          <div style="padding: 0 24px 20px; color: var(--mid); font-size: 0.95rem; line-height: 1.7; border-top: 1px solid var(--border);">
+            <p style="margin-top: 16px;">Cancellations made 48 hours or more before check-in receive a full refund. Cancellations within 48 hours may be subject to a one-night charge. Please contact us as early as possible if plans change.</p>
+          </div>
+        </details>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer role="contentinfo">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="logo">🐾 Loving Homes</div>
+        <p>Hong Kong's premier dog hotel, where every dog is treated like family.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="facilities.html">Facilities</a></li>
+          <li><a href="packages.html">Packages</a></li>
+          <li><a href="booking.html">Book a Stay</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Packages</h4>
+        <ul>
+          <li><a href="packages.html#premium">Premium</a></li>
+          <li><a href="packages.html#classic">Classic</a></li>
+          <li><a href="packages.html#daycare">Day Care</a></li>
+          <li><a href="packages.html#custom">Custom</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="tel:+85212345678">+852 1234 5678</a></li>
+          <li><a href="mailto:hello@lovinghomes.hk">hello@lovinghomes.hk</a></li>
+          <li>Kowloon, Hong Kong</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Loving Homes Dog Hotel. All rights reserved.</p>
+      <p>Designed with <span aria-label="love">❤️</span> for dogs and their families.</p>
+    </div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+</body>
+</html>
+
